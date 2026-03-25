@@ -1,0 +1,33 @@
+*{
+    margin:0;
+}
+
+table{width:90%;
+height: 97vh;
+margin: auto;}
+
+td{width: 5%;
+height: 7vh;}
+
+.borda{border:solid;
+text-align: center;}
+
+div{text-align: left;}
+
+.naometais{background-color: rgb(149, 202, 70);}
+.metais{background-color:rgb(228, 191, 122);}
+.metaisalct{background-color:rgba(201, 198, 61, 0.562);}
+.metaisT{background-color:rgba(190, 109, 122, 0.616);}
+.outrosmetais{background-color: rgb(173, 211, 173);}
+.gasesnobres{background-color: rgb(69, 128, 151);}
+.halog{background-color: rgb(51, 151, 151);}
+.semimetais{background-color: rgb(44, 156, 123);}
+.lantanídeos{background-color: rgb(76, 195, 231);}
+.actinídios{background-color: rgb(195, 181, 209);}
+h3{
+    text-align: center;
+    font-size: 50px;
+}
+#espaco{
+    height: 5vh;
+}
